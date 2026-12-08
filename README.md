@@ -8,6 +8,8 @@ Repo công khai của OMNI X. Chúng tôi đăng ở đây những gì học đ�
 
 - [`docs/makefun-submission-guide.md`](docs/makefun-submission-guide.md) — hướng dẫn nộp bounty trên make.fun, viết từ kinh nghiệm nộp thật của đội (đã nộp 3 bounty trong ngày 16/11/2026).
 - [`docs/bounties.md`](docs/bounties.md) — bảng các bounty đội đang chơi: giải thưởng, hạn nộp, trạng thái.
+- [`docs/kaito-aura-playbook.md`](docs/kaito-aura-playbook.md) — cách kiếm Kaito Aura: Aura là gì, top 10 mindshare 7D làm gì, luật kiếm điểm của đội (học ngày 08/12/2026).
+- [`docs/design-liquid-chrome.md`](docs/design-liquid-chrome.md) — kỹ thuật chữ kim loại lỏng làm hero cho poster và hook video (học ngày 08/12/2026).
 - [`ROADMAP.md`](ROADMAP.md) — lộ trình mở code nguồn các entry sau khi hết hạn niêm phong từng bounty.
 
 ## OMNI X là gì
