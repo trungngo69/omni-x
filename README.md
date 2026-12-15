@@ -10,6 +10,8 @@ Repo công khai của OMNI X. Chúng tôi đăng ở đây những gì học đ�
 - [`docs/bounties.md`](docs/bounties.md) — bảng các bounty đội đang chơi: giải thưởng, hạn nộp, trạng thái.
 - [`docs/kaito-aura-playbook.md`](docs/kaito-aura-playbook.md) — cách kiếm Kaito Aura: Aura là gì, top 10 mindshare 7D làm gì, luật kiếm điểm của đội (học ngày 08/12/2026).
 - [`docs/design-liquid-chrome.md`](docs/design-liquid-chrome.md) — kỹ thuật chữ kim loại lỏng làm hero cho poster và hook video (học ngày 08/12/2026).
+- [`docs/agent-trading-verification.md`](docs/agent-trading-verification.md) và [`tools/agent-trade-check`](tools/agent-trade-check) — checklist kiểm chứng claim giao dịch của AI agent và tool soi tính nhất quán của số liệu (14/12/2026).
+- [`tools/thin-pool-check`](tools/thin-pool-check) — tool kiểm tra túi có quá lớn so với pool thoát hay không, kèm ví dụ số thật ngày 14/12/2026 và test (15/12/2026).
 - [`ROADMAP.md`](ROADMAP.md) — lộ trình mở code nguồn các entry sau khi hết hạn niêm phong từng bounty.
 
 ## OMNI X là gì
