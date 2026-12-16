@@ -1,0 +1,10 @@
+const assert=require('assert');const g=require('./game.js');
+let s=g.makeLevel(7);
+assert.strictEqual(s.cells.filter(c=>c.anomaly).length,6,'six anomalies');
+assert.deepStrictEqual(g.makeLevel(7).cells.map(c=>c.anomaly),s.cells.map(c=>c.anomaly),'seeded');
+assert.strictEqual(g.scoreFor(6,10,10),1200+200+250);
+let f=g.forecast(s,1,0);assert.ok(f.damage>=0);
+g.move(s,1,0);assert.strictEqual(s.energy,2);assert.strictEqual(s.player.x,1);
+g.move(s,5,0);assert.strictEqual(s.player.x,1,'no teleport');
+g.endTurn(s);assert.strictEqual(s.turn,2);assert.strictEqual(s.energy,3);
+console.log('signal-forge tests ok');

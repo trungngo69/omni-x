@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signal Forge — OMNI X</title>
+<style>body{font-family:system-ui;background:#071018;color:#e8fff5;margin:0;padding:24px}h1{letter-spacing:.04em}
+#board{display:grid;grid-template-columns:repeat(6,64px);gap:6px}.cell{height:64px;border:1px solid #1e4d3f;border-radius:10px;background:#0d2233;color:#9ff5cf;font-size:20px;cursor:pointer}
+.cell:hover{outline:2px solid #37e0a0}.found{background:#3a2b00;color:#ffd75e}button{padding:10px 16px;border-radius:8px;border:0;background:#37e0a0;font-weight:700}
+#log{white-space:pre-line;opacity:.85;margin-top:16px}</style></head><body>
+<h1>signal forge</h1><p>move the scout (◆) one tile per energy. step on 6 hidden anomalies. bots (✕) chase each turn. hover a tile for damage forecast.</p>
+<p id="hud"></p><div id="board"></div><p><button id="end">end turn</button> <button id="next">next sector</button></p><div id="log"></div>
+<script src="game.js"></script><script>
+let seed=1,s=SignalForge.makeLevel(seed);
+function draw(){document.getElementById('hud').textContent=`sector ${seed} · turn ${s.turn} · energy ${s.energy} · hp ${s.player.hp} · found ${s.found}/6 · score ${s.score}`+(s.over?(s.won?' · cleared':' · scout down'):'');
+const b=document.getElementById('board');b.innerHTML='';
+s.cells.forEach((c,i)=>{const x=i%6,y=(i/6)|0,btn=document.createElement('button');btn.className='cell'+(c.found?' found':'');
+btn.textContent=s.player.x===x&&s.player.y===y?'◆':s.bots.some(o=>o.x===x&&o.y===y)?'✕':c.found?'!':c.signal;
+const f=SignalForge.forecast(s,x,y);btn.title=`forecast damage ${f.damage}, signal ${f.signal}`;
+btn.onclick=()=>{SignalForge.move(s,x-s.player.x,y-s.player.y);draw();};b.appendChild(btn);});
+document.getElementById('log').textContent=s.log.slice(-6).join('\n');}
+document.getElementById('end').onclick=()=>{SignalForge.endTurn(s);draw();};
+document.getElementById('next').onclick=()=>{seed++;s=SignalForge.makeLevel(seed);draw();};draw();
+</script></body></html>
