@@ -1,0 +1,92 @@
+[
+  {
+    "added": "2026-12-14",
+    "category": "onchain",
+    "name": "agent-trade-check",
+    "summary": "Checks whether viral AI trading claims reconcile internally before anyone repeats the numbers."
+  },
+  {
+    "added": "2026-12-15",
+    "category": "onchain",
+    "name": "thin-pool-check",
+    "summary": "Compares a bag with the pool it would sell into and checks top-10 holder concentration before planning an exit."
+  },
+  {
+    "added": "2026-12-16",
+    "category": "campaign",
+    "name": "campaign-tag-checker",
+    "summary": "Checks a campaign draft against the brief and reports exactly which required handles, hashtags and links are missing."
+  },
+  {
+    "added": "2026-12-17",
+    "category": "content",
+    "name": "x-article-coverage",
+    "summary": "Stops a false 'never posted about this' claim by requiring an angle log across three surfaces before concluding."
+  },
+  {
+    "added": "2026-12-19",
+    "category": "onchain",
+    "name": "contract-address-validator",
+    "summary": "Refuses a bad or truncated EVM contract address, with EIP-55 checksum validation, before anyone acts on it."
+  },
+  {
+    "added": "2026-12-20",
+    "category": "onchain",
+    "name": "mint-progress-scale",
+    "summary": "Pins down the scale of a mint-progress getter, raw versus scaled versus per-mint divisor, before recording the count."
+  },
+  {
+    "added": "2026-12-21",
+    "category": "onchain",
+    "name": "rpc-error-classifier",
+    "summary": "Separates RPC transport failures from on-chain reverts, with multi-endpoint consensus, before either enters a log."
+  },
+  {
+    "added": "2026-12-22",
+    "category": "content",
+    "name": "media-qc-checklist",
+    "summary": "Gates a campaign image or video on recorded evidence only, with versioned filenames and reused-name refusal."
+  },
+  {
+    "added": "2026-12-23",
+    "category": "campaign",
+    "name": "campaign-deadline",
+    "summary": "Converts a stated campaign deadline to Asia/Bangkok or refuses when the timezone is missing or ambiguous."
+  },
+  {
+    "added": "2026-12-25",
+    "category": "campaign",
+    "name": "bounty-evidence-pack",
+    "summary": "Checks a bounty submission pack so every claim is tied to openable evidence of the types the brief requires."
+  },
+  {
+    "added": "2026-12-26",
+    "category": "onchain",
+    "name": "constant-product-exit",
+    "summary": "Estimates what a sale into a constant-product pool actually returns, splitting fee and curve price impact exactly."
+  },
+  {
+    "added": "2026-12-27",
+    "category": "onchain",
+    "name": "holder-concentration",
+    "summary": "Turns a holder list into top-N share, HHI, Gini and Nakamoto coefficient on an explicit supply basis."
+  },
+  {
+    "added": "2026-12-28",
+    "category": "reporting",
+    "name": "changelog-entry",
+    "summary": "Generates one dated, source-linked changelog entry or inserts it into an existing changelog in the right place."
+  },
+  {
+    "added": "2026-12-29",
+    "category": "reporting",
+    "name": "weekly-index",
+    "summary": "Generates a weekly index of shipped work, refusing out-of-week entries and any link that is dead."
+  },
+  {
+    "added": "2026-12-30",
+    "category": "reporting",
+    "name": "tools-index",
+    "summary": "Generates this tools index from the known repository tree, refusing dead links and silent omissions alike."
+  }
+]
