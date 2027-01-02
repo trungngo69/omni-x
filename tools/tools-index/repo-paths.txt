@@ -20,6 +20,9 @@ tools/campaign-tag-checker/test_campaign_tag_checker.py
 tools/changelog-entry/README.md
 tools/changelog-entry/changelog_entry.py
 tools/changelog-entry/test_changelog_entry.py
+tools/commit-message-check/README.md
+tools/commit-message-check/commit_message_check.py
+tools/commit-message-check/test_commit_message_check.py
 tools/constant-product-exit/README.md
 tools/constant-product-exit/constant_product_exit.py
 tools/constant-product-exit/test_constant_product_exit.py

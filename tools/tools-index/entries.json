@@ -88,5 +88,11 @@
     "category": "reporting",
     "name": "tools-index",
     "summary": "Generates this tools index from the known repository tree, refusing dead links and silent omissions alike."
+  },
+  {
+    "added": "2026-12-31",
+    "category": "reporting",
+    "name": "commit-message-check",
+    "summary": "Checks a commit message before pushing, refusing secret material and full wallet addresses outright."
   }
 ]

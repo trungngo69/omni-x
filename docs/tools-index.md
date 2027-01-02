@@ -1,6 +1,6 @@
 # Tools index
 
-Generated 2026-12-30 by [tools-index](../tools/tools-index/) from the known repository tree. 15 tools. An entry whose directory leaves the tree, or a tool directory with no entry, refuses generation instead of drifting.
+Generated 2026-12-31 by [tools-index](../tools/tools-index/) from the known repository tree. 16 tools. An entry whose directory leaves the tree, or a tool directory with no entry, refuses generation instead of drifting.
 
 ## On-chain checks
 
@@ -34,5 +34,6 @@ Generated 2026-12-30 by [tools-index](../tools/tools-index/) from the known repo
 | Tool | Added | What it does |
 | --- | --- | --- |
 | [changelog-entry](../tools/changelog-entry/) | 2026-12-28 | Generates one dated, source-linked changelog entry or inserts it into an existing changelog in the right place. |
+| [commit-message-check](../tools/commit-message-check/) | 2026-12-31 | Checks a commit message before pushing, refusing secret material and full wallet addresses outright. |
 | [tools-index](../tools/tools-index/) | 2026-12-30 | Generates this tools index from the known repository tree, refusing dead links and silent omissions alike. |
 | [weekly-index](../tools/weekly-index/) | 2026-12-29 | Generates a weekly index of shipped work, refusing out-of-week entries and any link that is dead. |
